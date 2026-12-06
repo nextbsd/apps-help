@@ -139,6 +139,24 @@ HPIsTopicNode(HPNode *n)
   return self;
 }
 
+- (NSString *) displayName
+{
+  NSBundle *b;
+  NSString *own;
+
+  if (appPath == nil)
+    return name;
+  b = [NSBundle bundleWithPath: appPath];
+  own = [b objectForInfoDictionaryKey: @"GSHelpContentsFile"];
+  if (own != nil)
+    own = [[own lastPathComponent] stringByDeletingPathExtension];
+  else
+    own = [[b executablePath] lastPathComponent];
+  if ([name isEqual: own])
+    return [[appPath lastPathComponent] stringByDeletingPathExtension];
+  return name;
+}
+
 - (void) dealloc
 {
   RELEASE(path);

@@ -96,7 +96,7 @@ enum { HPRowHeading, HPRowBook, HPRowTopic };
   if (book != nil)
     {
       y += 10;
-      [self addRow: HPRowHeading object: [book name] height: 22 at: &y];
+      [self addRow: HPRowHeading object: [book displayName] height: 22 at: &y];
       [self addTopics: [book topics] at: &y];
     }
   y += 12;
@@ -178,7 +178,7 @@ enum { HPRowHeading, HPRowBook, HPRowTopic };
                     fromRect: NSZeroRect
                    operation: NSCompositeSourceOver
                     fraction: 1.0 respectFlipped: YES hints: nil];
-          [[b name] drawAtPoint: NSMakePoint(x + 26, NSMinY(r) + 5)
+          [[b displayName] drawAtPoint: NSMakePoint(x + 26, NSMinY(r) + 5)
                  withAttributes: a];
         }
       else
