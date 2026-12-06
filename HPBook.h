@@ -79,6 +79,10 @@
 - (NSString *) path;
 /* The bundle's name: NextBSD for NextBSD.help. */
 - (NSString *) name;
+/* The name to list it by: its app's name as File Viewer shows it
+   (Date & Time for DateTime.help in Date & Time.app) when it is the
+   app's own book, else the bundle's name. */
+- (NSString *) displayName;
 /* The <title> in its header, else "<name> Help". */
 - (NSString *) title;
 - (NSString *) appPath;

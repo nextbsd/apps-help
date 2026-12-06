@@ -120,7 +120,8 @@ static NSInteger HPCompareResults(id a, id b, void *context);
   HPBook *b;
 
   while ((b = [e nextObject]) != nil)
-    if ([[b name] isEqual: name] || [[b title] isEqual: name])
+    if ([[b name] isEqual: name] || [[b title] isEqual: name]
+        || [[b displayName] isEqual: name])
       return b;
   return nil;
 }
