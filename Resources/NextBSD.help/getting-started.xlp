@@ -4,7 +4,7 @@
   <table>
     <tr><td><b>Workspace</b></td><td>Your files, the desktop, and the desktop's Preferences</td></tr>
     <tr><td><b>The Dock</b></td><td>Your apps, minimized windows, and status extras</td></tr>
-    <tr><td><b>Settings</b></td><td>Displays, Network, Sound, Keyboard and the rest, in Applications</td></tr>
+    <tr><td><b>Settings</b></td><td>Displays, Network, Sound, Keyboard and the rest, in the Preferences folder in Applications</td></tr>
     <tr><td><b>Update</b></td><td>New versions of NextBSD, and earlier ones</td></tr>
     <tr><td><b>Help</b></td><td>This book, and a book for each app, from its Help menu</td></tr>
   </table>
