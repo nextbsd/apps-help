@@ -75,7 +75,8 @@ static NSInteger HPCompareResults(id a, id b, void *context);
   NSMutableSet *seen = [NSMutableSet set];
   NSFileManager *fm = [NSFileManager defaultManager];
   NSMutableArray *dirs = [NSMutableArray arrayWithObjects:
-    @"/System/Library/CoreServices", @"/System/Applications", nil];
+    @"/System/Library/CoreServices", @"/System/Applications",
+    @"/System/Applications/Preferences", nil];
   NSEnumerator *e;
   NSString *d;
 

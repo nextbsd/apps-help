@@ -27,8 +27,9 @@
 #import "HPBook.h"
 
 /* Books are .help bundles: Help.app's own (NextBSD Help) and those in
-   each app's Resources, in CoreServices, /System/Applications,
-   /Applications and ~/Applications. */
+   each app's Resources, in CoreServices, /System/Applications and its
+   Preferences folder (the settings apps), /Applications and
+   ~/Applications. */
 @interface HPLibrary : NSObject
 {
   NSMutableArray *books;
