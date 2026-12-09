@@ -18,7 +18,7 @@
   <legend x="250" y="14">The <b>menus</b> of the app you're using. Where they are depends on your style.</legend>
   <legend x="1320" y="60">The <b>desktop</b>, with your disks and what's in your Desktop folder.</legend>
   <legend x="700" y="300">A <b>File Viewer</b> window: Workspace, NextBSD's file manager.</legend>
-  <legend x="800" y="868">The <b>Dock</b>: your apps, and the status extras such as the clock.</legend>
+  <legend x="720" y="868">The <b>Dock</b>: your apps, and the status extras such as the clock.</legend>
 </legendfig>
 <h2>Your style</h2>
 <p>NextBSD can look and work like NeXTSTEP, like a Mac, or like Windows: where the menus are, where the Dock is, and what the window buttons look like. Choose one in <b>Workspace → Preferences… → Desktop</b>, and change any part of it after. Dark or Light is chosen there too.</p>

@@ -13,9 +13,10 @@
   </related>
 </aside>
 <legendfig src="dock.png" width="320">
-  <legend x="64" y="16"><b>Workspace</b>, the cube, is first: click it for a File Viewer. In the Windows style it is <b>Start</b>.</legend>
-  <legend x="144" y="16">Your <b>apps</b>. A dot shows which are open.</legend>
-  <legend x="292" y="16">The <b>Recycler</b> is always last. Drop files on it to throw them away.</legend>
+  <legend x="54" y="16"><b>Workspace</b>, the cube, is first: click it for a File Viewer. In the Windows style it is <b>Start</b>.</legend>
+  <legend x="119" y="16"><b>Preferences</b>: click it for a list of the settings apps. It is always there.</legend>
+  <legend x="184" y="16">Your <b>apps</b>, starting with Software. A dot shows which are open.</legend>
+  <legend x="265" y="16">The <b>Recycler</b> is always last. Drop files on it to throw them away.</legend>
 </legendfig>
 <h2>Where it is and how it looks</h2>
 <p>Choose the Dock's position and style in <b>Workspace → Preferences… → Desktop</b>, and its size, magnification and dots in <b>Preferences → Dock</b>. <b>Status extras</b> there chooses which extras are shown. In the Mac style the extras are at the right of the menu bar.</p>
