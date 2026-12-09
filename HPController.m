@@ -28,6 +28,12 @@
 #import "GNUstep.h"
 
 static const CGFloat HPToolbarHeight = 50, HPSidebarWidth = 230;
+/* The toolbar's insets and its search field (nextbsd/nextbsd#871): the
+   field is a text field, 22 high (METRICS_TEXT_INPUT_FIELD_HEIGHT), and
+   Back and the field sit the same distance from the window's sides
+   (METRICS_SPACE_12). */
+static const CGFloat HPToolbarInset = 12, HPSearchWidth = 240,
+  HPSearchHeight = 22;
 
 /* ---- the toolbar: back and forward, the title, "Search all help" ------- */
 
@@ -168,9 +174,9 @@ static const CGFloat HPToolbarHeight = 50, HPSidebarWidth = 230;
   [p fill];
   [[HPStyle line] set];
   [p stroke];
-  [m appendBezierPathWithOvalInRect: NSMakeRect(11, 8, 9, 9)];
-  [m moveToPoint: NSMakePoint(18.5, 15.5)];
-  [m lineToPoint: NSMakePoint(22, 19)];
+  [m appendBezierPathWithOvalInRect: NSMakeRect(11, 5, 9, 9)];
+  [m moveToPoint: NSMakePoint(18.5, 12.5)];
+  [m lineToPoint: NSMakePoint(22, 16)];
   [m setLineWidth: 1.6];
   [m setLineCapStyle: NSRoundLineCapStyle];
   [[HPStyle faint] set];
@@ -304,13 +310,15 @@ HPSubmenu(NSMenu *main, NSString *title)
   [toolbar setAutoresizingMask: NSViewWidthSizable | NSViewMinYMargin];
   [content addSubview: toolbar];
   nb = AUTORELEASE([[HPNavButton alloc]
-                     initWithFrame: NSMakeRect(12, 13, 24, 24) forward: NO]);
+                     initWithFrame: NSMakeRect(HPToolbarInset, 13, 24, 24)
+                          forward: NO]);
   [nb setTarget: self];
   [nb setAction: @selector(goBack:)];
   [nb setTag: 1];
   [toolbar addSubview: nb];
   nb = AUTORELEASE([[HPNavButton alloc]
-                     initWithFrame: NSMakeRect(38, 13, 24, 24) forward: YES]);
+                     initWithFrame: NSMakeRect(HPToolbarInset + 26, 13, 24, 24)
+                          forward: YES]);
   [nb setTarget: self];
   [nb setAction: @selector(goForward:)];
   [nb setTag: 2];
@@ -318,12 +326,14 @@ HPSubmenu(NSMenu *main, NSString *title)
 
   {
     HPSearchBox *box = AUTORELEASE([[HPSearchBox alloc] initWithFrame:
-      NSMakeRect(NSWidth(b) - 14 - 240, 11, 240, 28)]);
+      NSMakeRect(NSWidth(b) - HPToolbarInset - HPSearchWidth,
+                 floor((HPToolbarHeight - HPSearchHeight) / 2),
+                 HPSearchWidth, HPSearchHeight)]);
 
     [box setAutoresizingMask: NSViewMinXMargin];
     [toolbar addSubview: box];
     searchField = AUTORELEASE([[NSTextField alloc] initWithFrame:
-      NSMakeRect(30, 5, 240 - 38, 18)]);
+      NSMakeRect(30, 2, HPSearchWidth - 38, 18)]);
     [searchField setAutoresizingMask: NSViewWidthSizable];
     [searchField setBezeled: NO];
     [searchField setBordered: NO];
