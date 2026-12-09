@@ -2,7 +2,7 @@
 <legendfig src="styles.png" width="400">
   <legend x="515" y="150"><b>Choose your style</b>: NeXT, Mac or Windows.</legend>
   <legend x="515" y="340">Then any setting of it, such as where the Dock is or how windows minimize.</legend>
-  <legend x="515" y="475"><b>Appearance</b>: Dark or Light.</legend>
+  <legend x="515" y="446"><b>Appearance</b>: Dark or Light.</legend>
 </legendfig>
 <h2>What each style sets</h2>
 <table>

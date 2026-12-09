@@ -20,7 +20,7 @@
   <legend x="300" y="50">The <b>toolbar</b>: back, forward, up, home, the three views, and the search field.</legend>
   <legend x="110" y="84">The <b>Locations list</b>: your home folder and its folders, Favorites, the domains, and your disks.</legend>
   <legend x="600" y="88">The <b>path</b> of the folder: choose a folder that holds this one to go there.</legend>
-  <legend x="300" y="645">The <b>status line</b>.</legend>
+  <legend x="300" y="641">The <b>status line</b>.</legend>
 </legendfig>
 <ul>
   <li>Drag files to copy them; <b>Edit → Cut</b> and <b>Paste</b> moves them.</li>
