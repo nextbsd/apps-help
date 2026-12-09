@@ -1,8 +1,8 @@
 <p>A style sets how the desktop looks and works. Choose one in <b>Workspace → Preferences… → Desktop</b>, under <b>Choose your style</b>. Each is a starting point: every setting below it can still be changed, and <b>Use theme default</b> puts one back.</p>
 <legendfig src="styles.png" width="400">
-  <legend x="515" y="150"><b>Choose your style</b>: NeXT, Mac or Windows.</legend>
-  <legend x="515" y="340">Then any setting of it, such as where the Dock is or how windows minimize.</legend>
-  <legend x="515" y="446"><b>Appearance</b>: Dark or Light.</legend>
+  <legend x="543" y="160"><b>Choose your style</b>: NeXT, Mac or Windows.</legend>
+  <legend x="543" y="345">Then any setting of it, such as where the Dock is or how windows minimize.</legend>
+  <legend x="543" y="476"><b>Appearance</b>: Dark or Light.</legend>
 </legendfig>
 <h2>What each style sets</h2>
 <table>
