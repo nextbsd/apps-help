@@ -23,6 +23,7 @@
 
 #import "HPBook.h"
 #import "GNUstep.h"
+#import <GNUstepBase/GSLocale.h>
 
 static BOOL
 HPIsTopicNode(HPNode *n)
@@ -43,7 +44,7 @@ HPIsTopicNode(HPNode *n)
       if (t == nil)
         t = [aNode attribute: @"title"];
       ASSIGN(node, aNode);
-      ASSIGN(title, t != nil ? HPFoldSpace(t) : @"Untitled");
+      ASSIGN(title, t != nil ? HPFoldSpace(t) : NSLocalizedString(@"Untitled", nil));
       ASSIGN(identifier, [aNode attribute: @"id"] != nil
                            ? [aNode attribute: @"id"] : title);
       ASSIGN(keywords, [aNode attribute: @"keywords"]);
@@ -123,6 +124,43 @@ HPIsTopicNode(HPNode *n)
 
 @end
 
+/* A book's file in the user's language: Book.help/Japanese.lproj/file
+   when there is one, else Book.help/file. Translations keep the same
+   names, topic ids and links as the English files beside them. */
+static NSString *
+HPLocalizedFile(NSString *book, NSString *file)
+{
+  NSFileManager *fm = [NSFileManager defaultManager];
+  NSArray *langs = [[NSUserDefaults standardUserDefaults]
+                     stringArrayForKey: @"NSLanguages"];
+  NSEnumerator *e = [langs objectEnumerator];
+  NSString *lang;
+
+  /* NSLanguages may hold names (Japanese) or codes (ja, ja_JP), as
+     Language & Region writes them; the folders are named by name. */
+  while ((lang = [e nextObject]) != nil)
+    {
+      NSMutableArray *names = [NSMutableArray arrayWithObject: lang];
+      NSEnumerator *n;
+      NSString *name;
+
+      [names addObjectsFromArray: GSLanguagesFromLocale(lang)];
+      if ([names containsObject: @"English"])
+        break;
+      n = [names objectEnumerator];
+      while ((name = [n nextObject]) != nil)
+        {
+          NSString *p = [[book stringByAppendingPathComponent:
+                                 [name stringByAppendingPathExtension: @"lproj"]]
+                          stringByAppendingPathComponent: file];
+
+          if ([fm fileExistsAtPath: p])
+            return p;
+        }
+    }
+  return [book stringByAppendingPathComponent: file];
+}
+
 @implementation HPBook
 
 - (id) initWithPath: (NSString *)aPath app: (NSString *)anApp
@@ -153,7 +191,21 @@ HPIsTopicNode(HPNode *n)
   else
     own = [[b executablePath] lastPathComponent];
   if ([name isEqual: own])
-    return [[appPath lastPathComponent] stringByDeletingPathExtension];
+    {
+      /* A translated book's title names the app in the user's language:
+         "サウンド ヘルプ" gives "サウンド". */
+      NSString *suffix = [NSString stringWithFormat:
+                            NSLocalizedString(@"%@ Help", nil), @""];
+      NSString *t = [self title];
+
+      if ([suffix length] > 0 && [t hasSuffix: suffix]
+          && [t length] > [suffix length]
+          && HPLocalizedFile(path, @"main.xlp") != nil
+          && ![HPLocalizedFile(path, @"main.xlp") isEqual:
+                 [path stringByAppendingPathComponent: @"main.xlp"]])
+        return [t substringToIndex: [t length] - [suffix length]];
+      return [[appPath lastPathComponent] stringByDeletingPathExtension];
+    }
   return name;
 }
 
@@ -189,8 +241,7 @@ HPIsTopicNode(HPNode *n)
       /* Its own text comes first, before any topics inside it. */
       if (HPIsTopicNode(c) && src != nil)
         {
-          HPNode *file = [HPParser parseFile:
-                            [path stringByAppendingPathComponent: src]];
+          HPNode *file = [HPParser parseFile: HPLocalizedFile(path, src)];
           HPNode *body = [file find: @"document"];
 
           if (body == nil)
@@ -238,7 +289,7 @@ HPIsTopicNode(HPNode *n)
   if (loaded)
     return;
   loaded = YES;
-  main = [path stringByAppendingPathComponent: @"main.xlp"];
+  main = HPLocalizedFile(path, @"main.xlp");
   root = [HPParser parseFile: main];
   if (root == nil)
     {
@@ -270,7 +321,7 @@ HPIsTopicNode(HPNode *n)
 {
   [self load];
   return title != nil ? title
-                      : [NSString stringWithFormat: @"%@ Help", name];
+                      : [NSString stringWithFormat: NSLocalizedString(@"%@ Help", nil), name];
 }
 
 - (NSImage *) icon
@@ -306,11 +357,11 @@ HPIsTopicNode(HPNode *n)
   NSString *base = [file stringByDeletingPathExtension];
   NSString *variant = [NSString stringWithFormat: @"%@-%@.%@", base,
                                 light ? @"light" : @"dark", ext];
-  NSString *p = [path stringByAppendingPathComponent: variant];
+  NSString *p = HPLocalizedFile(path, variant);
 
   if ([fm fileExistsAtPath: p])
     return p;
-  return [path stringByAppendingPathComponent: file];
+  return HPLocalizedFile(path, file);
 }
 
 @end

@@ -1,0 +1,29 @@
+<p>ファイルビューアは、1 つのフォルダを表示する Workspace のウインドウです。Dock のキューブをクリックするか、Workspace で<b>ファイル → 新規ウインドウ</b>を選ぶと開きます。</p>
+<aside>
+  <h2>キーボードで</h2>
+  <table>
+    <tr><td><kbd>Return</kbd> または <kbd>⌘↓</kbd></td><td>開く</td></tr>
+    <tr><td><kbd>F2</kbd></td><td>名前変更</td></tr>
+    <tr><td><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd></td><td>リスト、列、アイコン</td></tr>
+    <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>戻る、進む</td></tr>
+    <tr><td><kbd>⌘U</kbd></td><td>このフォルダを含むフォルダ</td></tr>
+    <tr><td><kbd>⌘G</kbd></td><td>パスを指定してフォルダへ移動</td></tr>
+    <tr><td><kbd>⌘F</kbd></td><td>検索</td></tr>
+    <tr><td><kbd>⌘I</kbd></td><td>情報を見る</td></tr>
+  </table>
+  <related>
+    <ref book="Workspace" id="file-viewer">Workspace ヘルプ</ref>
+    <ref id="keyboard-shortcuts">キーボードショートカット</ref>
+  </related>
+</aside>
+<legendfig src="file-viewer.png" width="440">
+  <legend x="300" y="50"><b>ツールバー</b>: 戻る、進む、上へ、ホーム、3 つの表示方法、検索欄。</legend>
+  <legend x="110" y="84"><b>場所の一覧</b>: ホームフォルダとその中のフォルダ、お気に入り、ドメイン、ディスク。</legend>
+  <legend x="600" y="88">フォルダの<b>パス</b>: このフォルダを含むフォルダを選ぶと、そこへ移動します。</legend>
+  <legend x="300" y="641"><b>ステータス行</b>。</legend>
+</legendfig>
+<ul>
+  <li>ファイルはドラッグするとコピーされます。<b>編集 → カット</b>と<b>ペースト</b>で移動します。</li>
+  <li><b>ファイル → お気に入りに追加</b> <kbd>⌃⌘T</kbd> で、フォルダを場所の一覧に加えます。</li>
+  <li>詳しくは Workspace ヘルプを見てください。Workspace のヘルプメニューか、ここの Workspace の本から開けます。</li>
+</ul>

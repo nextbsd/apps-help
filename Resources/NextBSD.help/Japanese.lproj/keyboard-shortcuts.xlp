@@ -1,0 +1,46 @@
+<p>メニューのショートカットには Command キー <kbd>⌘</kbd> を使います。PC のキーボードではスタート (Windows) キーです。各アプリのメニューには、コマンドの横にショートカットが表示されます。</p>
+<aside>
+  <h2>どこでも</h2>
+  <table>
+    <tr><td><kbd>⌘?</kbd></td><td>ヘルプとアプリのメニューを検索</td></tr>
+    <tr><td><kbd>⌃↑</kbd></td><td>すべてのウインドウを表示</td></tr>
+    <tr><td><kbd>⌃↓</kbd></td><td>アプリのウインドウを表示</td></tr>
+    <tr><td><kbd>⌘M</kbd></td><td>ウインドウを最小化</td></tr>
+    <tr><td><kbd>⌘W</kbd></td><td>ウインドウを閉じる</td></tr>
+    <tr><td><kbd>⌘Q</kbd></td><td>アプリを終了</td></tr>
+  </table>
+  <tip>ウインドウの一覧では、矢印キーでウインドウを選んで <kbd>Return</kbd> を押します。<kbd>Esc</kbd> で一覧を閉じます。</tip>
+</aside>
+<h2>Workspace</h2>
+<table>
+  <tr><td><kbd>⌘N</kbd></td><td>新規ファイルビューア</td></tr>
+  <tr><td><kbd>⌘O</kbd></td><td>開く</td></tr>
+  <tr><td><kbd>⌘I</kbd></td><td>情報を見る</td></tr>
+  <tr><td><kbd>⌃⌘T</kbd></td><td>お気に入りに追加</td></tr>
+  <tr><td><kbd>⌘Z</kbd></td><td>直前の名前変更、移動、新規フォルダを取り消す</td></tr>
+  <tr><td><kbd>⌘X</kbd> <kbd>⌘C</kbd> <kbd>⌘V</kbd></td><td>カット、コピー、ペースト</td></tr>
+  <tr><td><kbd>⌘A</kbd></td><td>すべてを選択</td></tr>
+  <tr><td><kbd>⌘D</kbd></td><td>複製</td></tr>
+  <tr><td><kbd>⌘.</kbd></td><td>コピーや移動を中止</td></tr>
+  <tr><td><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd></td><td>リスト、列、アイコン</td></tr>
+  <tr><td><kbd>⌘+</kbd> <kbd>⌘-</kbd></td><td>アイコンを大きく、小さく</td></tr>
+  <tr><td><kbd>⌘H</kbd></td><td>隠しファイルを表示</td></tr>
+  <tr><td><kbd>⌘R</kbd></td><td>表示を更新</td></tr>
+  <tr><td><kbd>⌘F</kbd></td><td>検索</td></tr>
+  <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>戻る、進む</td></tr>
+  <tr><td><kbd>⌘U</kbd></td><td>このフォルダを含むフォルダ</td></tr>
+  <tr><td><kbd>⌘G</kbd></td><td>フォルダへ移動</td></tr>
+  <tr><td><kbd>⌘,</kbd></td><td>環境設定</td></tr>
+</table>
+<h2>ファイルとデスクトップ</h2>
+<table>
+  <tr><td><kbd>Return</kbd> または <kbd>⌘↓</kbd></td><td>開く</td></tr>
+  <tr><td><kbd>F2</kbd></td><td>名前変更。<kbd>Return</kbd> で確定、<kbd>Esc</kbd> で元の名前に戻る</td></tr>
+  <tr><td><kbd>⌘⌫</kbd></td><td>ごみ箱に入れる (デスクトップで)</td></tr>
+</table>
+<h2>NextBSD の起動時</h2>
+<table>
+  <tr><td><kbd>⌥</kbd> を押したまま</td><td>起動マネージャ: 起動するバージョンを選ぶ</td></tr>
+  <tr><td><kbd>V</kbd></td><td>すべてのメッセージを表示して起動</td></tr>
+  <tr><td><kbd>S</kbd></td><td>シングルユーザモードで起動</td></tr>
+</table>

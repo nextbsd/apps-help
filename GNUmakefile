@@ -17,6 +17,8 @@ include $(GNUSTEP_MAKEFILES)/common.make
 VERSION = 1.0
 PACKAGE_NAME = Help
 APP_NAME = Help
+Help_LANGUAGES = English Japanese
+Help_LOCALIZED_RESOURCE_FILES = Localizable.strings
 Help_APPLICATION_ICON = HelpViewer.tiff
 
 # NextBSD Help, the system's own book, comes with Help.

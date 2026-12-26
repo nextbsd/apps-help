@@ -1,0 +1,92 @@
+/* HPBook.m:46 */
+"Untitled" = "Untitled";
+
+/* HPBook.m:273 */
+"%@ Help" = "%@ Help";
+
+/* HPController.m:248, HPController.m:254, HPController.m:300 */
+"Help" = "Help";
+
+/* HPController.m:255 */
+"About Help" = "About Help";
+
+/* HPController.m:258 */
+"Hide" = "Hide";
+
+/* HPController.m:259 */
+"Quit Help" = "Quit Help";
+
+/* HPController.m:261 */
+"Edit" = "Edit";
+
+/* HPController.m:262 */
+"Cut" = "Cut";
+
+/* HPController.m:263 */
+"Copy" = "Copy";
+
+/* HPController.m:264 */
+"Paste" = "Paste";
+
+/* HPController.m:265 */
+"Select All" = "Select All";
+
+/* HPController.m:267 */
+"Search Help" = "Search Help";
+
+/* HPController.m:269 */
+"Go" = "Go";
+
+/* HPController.m:270 */
+"Back" = "Back";
+
+/* HPController.m:271 */
+"Forward" = "Forward";
+
+/* HPController.m:273 */
+"NextBSD Help" = "NextBSD Help";
+
+/* HPController.m:275 */
+"Window" = "Window";
+
+/* HPController.m:276 */
+"Minimize" = "Minimize";
+
+/* HPController.m:278 */
+"Close" = "Close";
+
+/* HPController.m:345 */
+"Search all help" = "Search all help";
+
+/* HPController.m:415, HPPage.m:1632 */
+"Search" = "Search";
+
+/* HPPage.m:1394 */
+"Tip" = "Tip";
+
+/* HPPage.m:1395 */
+"Note" = "Note";
+
+/* HPPage.m:1396 */
+"Important" = "Important";
+
+/* HPPage.m:1464 */
+"Related" = "Related";
+
+/* HPPage.m:1582 */
+"In this section" = "In this section";
+
+/* HPPage.m:1628 */
+"No topics found for “%@”." = "No topics found for “%@”.";
+
+/* HPPage.m:1630 */
+"%lu topic for “%@”" = "%lu topic for “%@”";
+
+/* HPPage.m:1630 */
+"%lu topics for “%@”" = "%lu topics for “%@”";
+
+/* HPPage.m:1634 */
+"Search results" = "Search results";
+
+/* HPSidebar.m:89 */
+"Books" = "Books";

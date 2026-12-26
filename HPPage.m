@@ -83,13 +83,16 @@ static const CGFloat HPMeasure = 640;
 {
   if ((self = [super init]) != nil)
     {
-      storage = [[NSTextStorage alloc] initWithAttributedString: s];
+      storage = [[NSTextStorage alloc] init];
       layout = [[NSLayoutManager alloc] init];
       container = [[NSTextContainer alloc]
                     initWithContainerSize: NSMakeSize(400, 1e7)];
       [container setLineFragmentPadding: 0];
       [layout addTextContainer: container];
       [storage addLayoutManager: layout];
+      /* Set as an edit, so the storage fixes its fonts: characters the
+         font lacks (Japanese in Inter) get one that has them. */
+      [storage setAttributedString: s];
     }
   return self;
 }
@@ -1388,9 +1391,9 @@ HPTrim(NSAttributedString *s)
 
       [self flushInto: stack];
       if (label == nil)
-        label = [nm isEqual: @"tip"] ? @"Tip"
-              : [nm isEqual: @"note"] ? @"Note"
-              : [nm isEqual: @"information"] ? @"" : @"Important";
+        label = [nm isEqual: @"tip"] ? NSLocalizedString(@"Tip", nil)
+              : [nm isEqual: @"note"] ? NSLocalizedString(@"Note", nil)
+              : [nm isEqual: @"information"] ? @"" : NSLocalizedString(@"Important", nil);
       [body addBlock: [self textFrom: [self inlineOf: n attributes:
                                          HPAttrs([HPStyle fontOfSize: 13],
                                                  [HPStyle text], 4)]
@@ -1458,7 +1461,7 @@ HPTrim(NSAttributedString *s)
       if ([l count] > 0)
         {
           [stack addBlock: HPHeading([n attribute: @"title"] != nil
-                                       ? [n attribute: @"title"] : @"Related",
+                                       ? [n attribute: @"title"] : NSLocalizedString(@"Related", nil),
                                      16, 22)];
           [l setSpaceBefore: 8];
           [stack addBlock: l];
@@ -1576,7 +1579,7 @@ HPTrim(NSAttributedString *s)
       while ((t = [e nextObject]) != nil)
         [l addItem: HPLinkLine([t title], HPTopicLink(t), 14)];
       [l setGap: 8];
-      [page addBlock: HPHeading(@"In this section", 16, 22)];
+      [page addBlock: HPHeading(NSLocalizedString(@"In this section", nil), 16, 22)];
       [l setSpaceBefore: 10];
       [page addBlock: l];
     }
@@ -1622,13 +1625,13 @@ HPTrim(NSAttributedString *s)
   NSString *count;
 
   count = [topics count] == 0
-    ? [NSString stringWithFormat: @"No topics found for “%@”.", query]
-    : [NSString stringWithFormat: @"%lu topic%@ for “%@”",
-                (unsigned long)[topics count],
-                [topics count] == 1 ? @"" : @"s", query];
-  [page addBlock: HPText(@"Search", HPAttrs([HPStyle fontOfSize: 12],
+    ? [NSString stringWithFormat: NSLocalizedString(@"No topics found for “%@”.", nil), query]
+    : [NSString stringWithFormat: [topics count] == 1
+                ? NSLocalizedString(@"%lu topic for “%@”", nil) : NSLocalizedString(@"%lu topics for “%@”", nil),
+                (unsigned long)[topics count], query];
+  [page addBlock: HPText(NSLocalizedString(@"Search", nil), HPAttrs([HPStyle fontOfSize: 12],
                                             [HPStyle dim], 0), 0)];
-  [page addBlock: HPHeading(@"Search results", 26, 8)];
+  [page addBlock: HPHeading(NSLocalizedString(@"Search results", nil), 26, 8)];
   [page addBlock: HPText(count, HPAttrs([HPStyle fontOfSize: 14],
                                         [HPStyle dim], 0), 6)];
   while ((t = [e nextObject]) != nil)

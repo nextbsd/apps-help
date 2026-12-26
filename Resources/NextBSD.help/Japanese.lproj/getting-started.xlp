@@ -1,0 +1,26 @@
+<p>NextBSD へようこそ。画面に何があるか、どこに何があるかを紹介します。</p>
+<aside>
+  <h2>どこに何があるか</h2>
+  <table>
+    <tr><td><b>Workspace</b></td><td>ファイル、デスクトップ、デスクトップの環境設定</td></tr>
+    <tr><td><b>Dock</b></td><td>アプリ、最小化したウインドウ、ステータス表示</td></tr>
+    <tr><td><b>設定</b></td><td>ディスプレイ、ネットワーク、サウンド、キーボードなど。Applications の Preferences フォルダにあります</td></tr>
+    <tr><td><b>アップデート</b></td><td>NextBSD の新しいバージョンと、以前のバージョン</td></tr>
+    <tr><td><b>ヘルプ</b></td><td>この本と、各アプリの本。アプリのヘルプメニューから開きます</td></tr>
+  </table>
+  <tip>どのアプリでも、ヘルプメニューの最初は<b>検索</b>です。いくつか語を入力すると、ヘルプのトピックや、そのアプリのメニューコマンドが見つかります。<kbd>⌘?</kbd> で開きます。</tip>
+  <related>
+    <ref id="styles">スタイル: NeXT、Mac、Windows</ref>
+    <ref id="keyboard-shortcuts">キーボードショートカット</ref>
+  </related>
+</aside>
+<legendfig src="getting-started.png" width="460">
+  <legend x="250" y="14">使っているアプリの<b>メニュー</b>。どこに出るかはスタイルによって変わります。</legend>
+  <legend x="1320" y="60"><b>デスクトップ</b>。ディスクと、Desktop フォルダの中身が並びます。</legend>
+  <legend x="700" y="300"><b>ファイルビューア</b>のウインドウ。NextBSD のファイルマネージャ Workspace のウインドウです。</legend>
+  <legend x="720" y="868"><b>Dock</b>。アプリと、時計などのステータス表示が並びます。</legend>
+</legendfig>
+<h2>スタイル</h2>
+<p>NextBSD は、NeXTSTEP 風、Mac 風、Windows 風に見た目と使い勝手を変えられます。メニューの位置、Dock の位置、ウインドウのボタンの形などが変わります。<b>Workspace → 環境設定... → デスクトップ</b>で選び、そのあとで細かく変えることもできます。ダークとライトもここで選びます。</p>
+<h2>ログアウトと電源オフ</h2>
+<p>ログアウト、再起動、電源オフは、実行する前に確認します。NeXT スタイルでは Workspace のメニューの最後に、Mac スタイルではメニューバーの左端の <b>NextBSD</b> メニュー (キューブ) に、Windows スタイルではスタートの電源ボタンにあります。</p>

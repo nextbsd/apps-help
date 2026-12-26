@@ -1,0 +1,28 @@
+<p>デスクトップのアイコンを表示すると、Mac の Finder と同じように、ディスクと Desktop フォルダの中身がデスクトップに並びます。Mac と Windows のスタイルでは表示し、NeXT スタイルでは表示しません。</p>
+<aside>
+  <h2>キーボードで</h2>
+  <table>
+    <tr><td><kbd>Return</kbd> または <kbd>⌘↓</kbd></td><td>開く</td></tr>
+    <tr><td><kbd>F2</kbd></td><td>名前変更</td></tr>
+    <tr><td><kbd>⌘⌫</kbd></td><td>ごみ箱に入れる</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>隣のアイコンを選ぶ</td></tr>
+    <tr><td>名前を入力</td><td>その文字で始まるアイコンを選ぶ</td></tr>
+  </table>
+  <tip>NeXT スタイルでは、デスクトップに何も置きません。アイコンを表示するには、Workspace → 環境設定 → デスクトップ → デスクトップのアイコンで<b>表示</b>を選びます。</tip>
+  <related>
+    <ref id="eject">ディスクの取り出し</ref>
+    <ref id="styles">スタイル: NeXT、Mac、Windows</ref>
+    <ref book="Workspace" id="copying-and-moving">コピーと移動</ref>
+  </related>
+</aside>
+<legendfig src="desktop-icons.png" width="178">
+  <legend x="150" y="40"><b>NextBSD</b> は起動ディスクです。接続したディスクはその下に並び、取り出すと消えます。</legend>
+  <legend x="150" y="130">続いて <b>Desktop</b> フォルダの中身が、並べ替えた順に並びます。</legend>
+  <legend x="16" y="300">項目を右クリックすると、開く、情報を見る、名前変更、コピー、ごみ箱に入れるなどが選べます。</legend>
+</legendfig>
+<h2>アイコンの整理</h2>
+<ul>
+  <li>アイコンは置いた場所に留まります。新しいアイコンは、隅から各列を下へたどって最初に空いている場所に入ります。</li>
+  <li>デスクトップを右クリックして<b>並べ替え</b>を選ぶと、名前、種類、日付の順に並びます。<b>整頓</b>を選ぶと、そろえて並べ直します。</li>
+  <li>ファイルをフォルダやディスクのアイコンにドロップすると、そこにコピーされます。</li>
+</ul>

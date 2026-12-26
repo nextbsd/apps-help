@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NextBSD Help: the system's book, which comes with Help.app. The format
+     is XLP; see this repository's README. Japanese translation: the files
+     beside this one, with the same names, ids and links as ../. -->
+<document>
+<header>
+  <title>NextBSD ヘルプ</title>
+  <icon src="NextBSD.png"/>
+</header>
+
+<chapter id="getting-started" name="はじめに" src="getting-started.xlp" keywords="welcome overview start introduction ようこそ 概要 はじめに"/>
+<chapter id="styles" name="スタイル: NeXT、Mac、Windows" src="styles.xlp" keywords="style look appearance dark light theme menu bar taskbar preferences スタイル 外観 ダーク ライト テーマ メニューバー タスクバー"/>
+<chapter id="desktop" name="デスクトップ" src="desktop.xlp" keywords="background wallpaper desktop デスクトップ 背景 壁紙">
+  <section id="desktop-icons" name="デスクトップのアイコン" src="desktop-icons.xlp" keywords="icons disks desktop folder アイコン ディスク フォルダ"/>
+  <section id="eject" name="ディスクの取り出し" src="eject.xlp" keywords="eject unmount usb disk drive remove 取り出し 取り出す アンマウント USB ディスク"/>
+</chapter>
+<chapter id="dock" name="Dock" src="dock.xlp" keywords="dock taskbar start menu recycler trash extras タスクバー スタート ごみ箱 エクストラ"/>
+<chapter id="file-viewer" name="ファイルビューア" src="file-viewer.xlp" keywords="workspace files folders finder ファイル フォルダ"/>
+<chapter id="keyboard-shortcuts" name="キーボードショートカット" src="keyboard-shortcuts.xlp" keywords="keys keyboard shortcuts command キー キーボード ショートカット コマンド"/>
+<chapter id="updates" name="アップデートと以前のバージョン" src="updates.xlp" keywords="update upgrade installed versions boot environment rollback go back startup manager アップデート バージョン ブート環境 戻す 起動マネージャ"/>
+</document>
