@@ -245,37 +245,37 @@ HPSubmenu(NSMenu *main, NSString *title)
 
 - (void) makeMenu
 {
-  NSMenu *main = AUTORELEASE([[NSMenu alloc] initWithTitle: @"Help"]);
+  NSMenu *main = AUTORELEASE([[NSMenu alloc] initWithTitle: NSLocalizedString(@"Help", nil)]);
   NSMenu *m;
 
   /* The app's own menu, called Help as the app is. There's no Help menu
      of Help's own: the NextBSD theme adds one to every app, with the
      help search and NextBSD Help, and Go has NextBSD Help too. */
-  m = HPSubmenu(main, @"Help");
-  [m addItemWithTitle: @"About Help"
+  m = HPSubmenu(main, NSLocalizedString(@"Help", nil));
+  [m addItemWithTitle: NSLocalizedString(@"About Help", nil)
                action: @selector(orderFrontStandardAboutPanel:)
         keyEquivalent: @""];
-  [m addItemWithTitle: @"Hide" action: @selector(hide:) keyEquivalent: @"h"];
-  [m addItemWithTitle: @"Quit Help" action: @selector(terminate:)
+  [m addItemWithTitle: NSLocalizedString(@"Hide", nil) action: @selector(hide:) keyEquivalent: @"h"];
+  [m addItemWithTitle: NSLocalizedString(@"Quit Help", nil) action: @selector(terminate:)
         keyEquivalent: @"q"];
-  m = HPSubmenu(main, @"Edit");
-  [m addItemWithTitle: @"Cut" action: @selector(cut:) keyEquivalent: @"x"];
-  [m addItemWithTitle: @"Copy" action: @selector(copy:) keyEquivalent: @"c"];
-  [m addItemWithTitle: @"Paste" action: @selector(paste:) keyEquivalent: @"v"];
-  [m addItemWithTitle: @"Select All" action: @selector(selectAll:)
+  m = HPSubmenu(main, NSLocalizedString(@"Edit", nil));
+  [m addItemWithTitle: NSLocalizedString(@"Cut", nil) action: @selector(cut:) keyEquivalent: @"x"];
+  [m addItemWithTitle: NSLocalizedString(@"Copy", nil) action: @selector(copy:) keyEquivalent: @"c"];
+  [m addItemWithTitle: NSLocalizedString(@"Paste", nil) action: @selector(paste:) keyEquivalent: @"v"];
+  [m addItemWithTitle: NSLocalizedString(@"Select All", nil) action: @selector(selectAll:)
         keyEquivalent: @"a"];
-  [m addItemWithTitle: @"Search Help" action: @selector(findInHelp:)
+  [m addItemWithTitle: NSLocalizedString(@"Search Help", nil) action: @selector(findInHelp:)
         keyEquivalent: @"f"];
-  m = HPSubmenu(main, @"Go");
-  [m addItemWithTitle: @"Back" action: @selector(goBack:) keyEquivalent: @"["];
-  [m addItemWithTitle: @"Forward" action: @selector(goForward:)
+  m = HPSubmenu(main, NSLocalizedString(@"Go", nil));
+  [m addItemWithTitle: NSLocalizedString(@"Back", nil) action: @selector(goBack:) keyEquivalent: @"["];
+  [m addItemWithTitle: NSLocalizedString(@"Forward", nil) action: @selector(goForward:)
         keyEquivalent: @"]"];
-  [m addItemWithTitle: @"NextBSD Help" action: @selector(goHome:)
+  [m addItemWithTitle: NSLocalizedString(@"NextBSD Help", nil) action: @selector(goHome:)
         keyEquivalent: @""];
-  m = HPSubmenu(main, @"Window");
-  [m addItemWithTitle: @"Minimize" action: @selector(performMiniaturize:)
+  m = HPSubmenu(main, NSLocalizedString(@"Window", nil));
+  [m addItemWithTitle: NSLocalizedString(@"Minimize", nil) action: @selector(performMiniaturize:)
         keyEquivalent: @"m"];
-  [m addItemWithTitle: @"Close" action: @selector(performClose:)
+  [m addItemWithTitle: NSLocalizedString(@"Close", nil) action: @selector(performClose:)
         keyEquivalent: @"w"];
   [NSApp setWindowsMenu: m];
   [NSApp setMainMenu: main];
@@ -297,7 +297,7 @@ HPSubmenu(NSMenu *main, NSString *title)
                                   | NSResizableWindowMask
                          backing: NSBackingStoreBuffered
                            defer: NO];
-  [window setTitle: @"Help"];
+  [window setTitle: NSLocalizedString(@"Help", nil)];
   [window setMinSize: NSMakeSize(640, 400)];
   [window setReleasedWhenClosed: NO];
   content = AUTORELEASE([[HPContentView alloc]
@@ -342,7 +342,7 @@ HPSubmenu(NSMenu *main, NSString *title)
     [searchField setFont: [HPStyle fontOfSize: 12]];
     [searchField setTextColor: [HPStyle text]];
     [[searchField cell] setScrollable: YES];
-    [[searchField cell] setPlaceholderString: @"Search all help"];
+    [[searchField cell] setPlaceholderString: NSLocalizedString(@"Search all help", nil)];
     [box addSubview: searchField];
   }
   [searchField setTarget: self];
@@ -412,7 +412,7 @@ HPSubmenu(NSMenu *main, NSString *title)
   if (q != nil)
     {
       ASSIGN(query, q);
-      [toolbar setTitle: @"Search"];
+      [toolbar setTitle: NSLocalizedString(@"Search", nil)];
       [sidebar showBook: book topic: nil];
       [pageView setPage: [HPPageBuilder pageForResults:
         [[HPLibrary sharedLibrary] search: q] query: q]];

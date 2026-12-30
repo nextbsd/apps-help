@@ -1,0 +1,92 @@
+/* HPBook.m:46 */
+"Untitled" = "名称未設定";
+
+/* HPBook.m:273 */
+"%@ Help" = "%@ ヘルプ";
+
+/* HPController.m:248, HPController.m:254, HPController.m:300 */
+"Help" = "ヘルプ";
+
+/* HPController.m:255 */
+"About Help" = "ヘルプについて";
+
+/* HPController.m:258 */
+"Hide" = "隠す";
+
+/* HPController.m:259 */
+"Quit Help" = "ヘルプを終了";
+
+/* HPController.m:261 */
+"Edit" = "編集";
+
+/* HPController.m:262 */
+"Cut" = "カット";
+
+/* HPController.m:263 */
+"Copy" = "コピー";
+
+/* HPController.m:264 */
+"Paste" = "ペースト";
+
+/* HPController.m:265 */
+"Select All" = "すべてを選択";
+
+/* HPController.m:267 */
+"Search Help" = "ヘルプを検索";
+
+/* HPController.m:269 */
+"Go" = "移動";
+
+/* HPController.m:270 */
+"Back" = "戻る";
+
+/* HPController.m:271 */
+"Forward" = "進む";
+
+/* HPController.m:273 */
+"NextBSD Help" = "NextBSD ヘルプ";
+
+/* HPController.m:275 */
+"Window" = "ウインドウ";
+
+/* HPController.m:276 */
+"Minimize" = "最小化";
+
+/* HPController.m:278 */
+"Close" = "閉じる";
+
+/* HPController.m:345 */
+"Search all help" = "すべてのヘルプを検索";
+
+/* HPController.m:415, HPPage.m:1632 */
+"Search" = "検索";
+
+/* HPPage.m:1394 */
+"Tip" = "ヒント";
+
+/* HPPage.m:1395 */
+"Note" = "メモ";
+
+/* HPPage.m:1396 */
+"Important" = "重要";
+
+/* HPPage.m:1464 */
+"Related" = "関連項目";
+
+/* HPPage.m:1582 */
+"In this section" = "このセクションの内容";
+
+/* HPPage.m:1628 */
+"No topics found for “%@”." = "「%@」に一致するトピックはありません。";
+
+/* HPPage.m:1630 */
+"%lu topic for “%@”" = "「%2$@」のトピック %1$lu 件";
+
+/* HPPage.m:1630 */
+"%lu topics for “%@”" = "「%2$@」のトピック %1$lu 件";
+
+/* HPPage.m:1634 */
+"Search results" = "検索結果";
+
+/* HPSidebar.m:89 */
+"Books" = "ブック";

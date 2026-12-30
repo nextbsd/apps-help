@@ -122,7 +122,9 @@ static NSInteger HPCompareResults(id a, id b, void *context);
 
   while ((b = [e nextObject]) != nil)
     if ([[b name] isEqual: name] || [[b title] isEqual: name]
-        || [[b displayName] isEqual: name])
+        || [[b displayName] isEqual: name]
+        || [[[[b appPath] lastPathComponent] stringByDeletingPathExtension]
+             isEqual: name])
       return b;
   return nil;
 }

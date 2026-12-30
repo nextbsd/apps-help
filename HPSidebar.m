@@ -86,7 +86,7 @@ enum { HPRowHeading, HPRowBook, HPRowTopic };
   HPBook *b;
 
   [rows removeAllObjects];
-  [self addRow: HPRowHeading object: @"Books" height: 22 at: &y];
+  [self addRow: HPRowHeading object: NSLocalizedString(@"Books", nil) height: 22 at: &y];
   e = [books objectEnumerator];
   while ((b = [e nextObject]) != nil)
     {
